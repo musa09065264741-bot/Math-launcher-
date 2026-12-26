@@ -66,6 +66,7 @@ import com.example.ui.components.AppIconTile
 import com.example.ui.components.FolderIconTile
 import com.example.ui.components.HomeWidgetCard
 import com.example.ui.components.IosHomeWidgetShowcase
+import com.example.ui.components.MathClockCard
 import com.example.ui.state.LauncherUiState
 import com.example.ui.theme.GlassDarkBorder
 import com.example.ui.theme.GlassDarkFill
@@ -213,6 +214,10 @@ fun HomeScreen(
                 verticalArrangement = Arrangement.spacedBy(16.dp)
             ) {
                 Spacer(modifier = Modifier.height(4.dp))
+
+                if (page == 0) {
+                    MathClockCard()
+                }
 
                 if (isIos && page == 0) {
                     IosHomeWidgetShowcase(
