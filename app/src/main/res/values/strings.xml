@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Maths Launcher</string>
+    <string name="search_apps_hint">Search apps</string>
+    <string name="drawer_title">App Library</string>
+    <string name="studio_title">Maths Studio</string>
+    <string name="lock_studio_title">Lock Screen Studio</string>
+    <string name="aod_workspace_title">Always-On Display</string>
+    <string name="default_launcher_title">Default Home App</string>
+    <string name="set_default_launcher">Set as Default</string>
+    <string name="default_launcher_active">Maths Launcher is active</string>
+    <string name="cd_open_drawer">Open app library</string>
+    <string name="cd_open_studio">Open Maths Studio</string>
+    <string name="cd_open_control_panel">Open quick panel</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_close_overlay">Close</string>
+    <string name="cd_folder_icon">App folder</string>
+    <string name="cd_wallpaper_preview">Wallpaper preview</string>
+    <string name="os_limit_control_center">Android restricts third-party apps from reading other apps’ notifications or replacing the protected system shade. This panel provides supported launcher-side controls and direct system settings shortcuts.</string>
+    <string name="os_limit_lock_screen">Android does not permit ordinary launchers to replace the protected system lock screen or run unrestricted system-level Always-On Display. Designs here provide full-screen interactive previews and can apply the chosen wallpaper to your system lock or home screen.</string>
+</resources>

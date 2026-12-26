@@ -1,0 +1,6 @@
+{
+  "name": "Maths Launcher",
+  "description": "A minimalist, precision-crafted hybrid Android launcher combining Android flexibility with iOS-inspired elegance, centralized customization studios, and live lock screen & AOD design previews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
